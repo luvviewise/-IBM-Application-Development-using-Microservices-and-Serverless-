@@ -16,7 +16,7 @@ def greetings_get():  # noqa: E501
         "German": "guten tag",
         "Italian": "salve",
         "Chinese": "nǐn hǎo",
-        "Portuguese": "olá",
+        "Portuguese": "holá",
         "Arabic": "asalaam alaikum",
         "Japanese": "konnichiwa",
         "Korean": "anyoung haseyo",
